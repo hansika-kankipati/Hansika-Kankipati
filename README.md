@@ -1,16 +1,11 @@
-## Hi there 👋
+# Hi,I am Hansika👋
 
-<!--
-**hansika-kankipati/Hansika-Kankipati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 class 12 student,aiming to study computer science & engineering at Seoul National University(SNU),Korea
+- 🌱 I’m currently learning : python 
+- 💡 Intereseted in : AI and problem solving with tech 
+- 📌 What I'm working on:
+    • Building small projects to learn by doing
+    • Practicing problem-solving and coding fundamentals 
+- 📫 How to reach me: hansikakankipati@gmail.com/+918341545408
+- 😄 Pronouns: she/her
+  
